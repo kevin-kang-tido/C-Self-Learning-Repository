@@ -1,0 +1,16 @@
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\bin\Debug\net10.0\Learning Project.exe
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\bin\Debug\net10.0\Learning Project.deps.json
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\bin\Debug\net10.0\Learning Project.runtimeconfig.json
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\bin\Debug\net10.0\Learning Project.runtimeconfig.dev.json
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\bin\Debug\net10.0\Learning Project.dll
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\bin\Debug\net10.0\Learning Project.pdb
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\obj\Debug\net10.0\Learning Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\obj\Debug\net10.0\Learning Project.AssemblyInfoInputs.cache
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\obj\Debug\net10.0\Learning Project.AssemblyInfo.cs
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\obj\Debug\net10.0\Learning Project.csproj.CoreCompileInputs.cache
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\obj\Debug\net10.0\Learning Project.dll
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\obj\Debug\net10.0\refint\Learning Project.dll
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\obj\Debug\net10.0\Learning Project.pdb
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\obj\Debug\net10.0\Learning Project.genruntimeconfig.cache
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\obj\Debug\net10.0\ref\Learning Project.dll
+C:\Users\admin\Pictures\C# Project\Learning Project\Learning Project\obj\Debug\net10.0\Learning.97C059DE.Up2Date
